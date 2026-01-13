@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/assets/(.*)", "dest": "/public/assets/$1" },
+    { "src": "/(.*\\.(html|css|js|png|jpg|jpeg|webp|svg|ico))", "dest": "/public/$1" }
+  ]
+}

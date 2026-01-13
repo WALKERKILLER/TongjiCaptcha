@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TongjiCaptcha</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="captcha-container" id="container">
+      <div class="loading" id="loading">加载中...</div>
+
+      <div class="captcha-box" id="captchaBox" hidden>
+        <div class="header">
+          <p id="prompt"></p>
+        </div>
+
+        <div class="grid" id="grid" aria-label="captcha grid"></div>
+
+        <div class="actions">
+          <button id="refreshBtn" class="refresh-btn" type="button">刷新</button>
+          <button id="submitBtn" class="verify-btn" type="button">提交</button>
+        </div>
+
+        <div class="message" id="message" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
