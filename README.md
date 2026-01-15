@@ -1,4 +1,4 @@
-# TongjiCaptcha - 同济九宫格验证码
+# YourTJCaptcha
 
 基于同济大学校园场景的九宫格图片验证码服务，采用无状态 JWT 方案，支持 Vercel 部署。
 
